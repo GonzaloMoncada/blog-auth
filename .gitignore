@@ -1,0 +1,17 @@
+node_modules/
+npm-debug.log*
+pnpm-lock.yaml
+pnpm-workspace.yaml
+yarn-debug.log*
+yarn-error.log*
+
+.env
+backend/.env
+frontend/.env
+
+backend/dist/
+frontend/.next/
+frontend/out/
+
+logs/
+*.log
